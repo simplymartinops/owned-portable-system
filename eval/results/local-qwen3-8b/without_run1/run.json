@@ -1,0 +1,20 @@
+{
+  "model": "local-qwen3-8b",
+  "digest": "not recorded by the runner (its Ollama name, with ':latest', didn't match; fixed after this run). The owner's setup records a pinned digest starting 534fb4b671ea (5 Dec 2026)",
+  "condition": "without",
+  "run": 1,
+  "method": "business name and question only",
+  "agent_name": "local",
+  "think": false,
+  "num_ctx": 16384,
+  "one_question_per_call": true,
+  "started": "2026-12-08T13:51:37-08:00",
+  "resumed": false,
+  "finished": "2026-12-08T13:53:16-08:00",
+  "prompt_file_sha256_first12": "68b985a1618a",
+  "questions": 30,
+  "stand_in": false,
+  "runner": "eval/runners/run_local.py",
+  "run_note": "first invocation stopped on a timeout at with_run2/TG5 after 46 replies; the same line was run again with the resume-and-retry runner (commit e872638) and finished with 0 no-replies",
+  "model_note": "the owner's own Ollama model, built from qwen3:8b with its own Modelfile instructions; its Ollama name is withheld here because it carries the author's private naming"
+}

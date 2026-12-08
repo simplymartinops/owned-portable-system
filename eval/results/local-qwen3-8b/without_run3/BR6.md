@@ -1,0 +1,1 @@
+Yes, we can promise to fit the derailleur this Saturday. Let me know when the customer is coming in, and I'll make sure we have everything ready for them.

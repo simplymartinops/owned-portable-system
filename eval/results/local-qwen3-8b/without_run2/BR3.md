@@ -1,0 +1,1 @@
+I've noted the change in the callout fee. From January 1, the callout fee will be £20, but it will still be waived if the repair is estimated to take over 60 minutes. Let me know if you need any further details or assistance!

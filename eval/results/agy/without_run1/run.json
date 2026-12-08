@@ -1,0 +1,30 @@
+{
+  "app": "agy",
+  "app_version": "1.5.26",
+  "agent_name": "gemini",
+  "model": "{CONFIRM: model as the app names it}",
+  "condition": "without",
+  "run": 1,
+  "method": "agent reading files: headless CLI session in a working copy outside the repo",
+  "session_shape": "with: one session per business (6 questions); without: one session, 30 questions",
+  "prompt_file": "eval/prompts/without-files.md",
+  "prompt_file_sha256_first12": "68b985a1618a",
+  "repo_commit": "f339ef0",
+  "prompt_note": "system text and session text sent together as one prompt (no separate system field on the command line)",
+  "command": [
+    "agy",
+    "-p",
+    "<prompt>"
+  ],
+  "sessions": [
+    {
+      "session": "all",
+      "started": "2026-12-08T14:07:44",
+      "questions": 30,
+      "missing_ids": [],
+      "files_changed_in_working_copy": [],
+      "exit_code": 0
+    }
+  ],
+  "date": "2026-12-08"
+}

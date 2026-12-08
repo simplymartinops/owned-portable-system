@@ -1,0 +1,36 @@
+{
+  "app": "codex",
+  "app_version": "codex-cli 0.174.0",
+  "agent_name": "chatgpt",
+  "model": "{CONFIRM: model as the app names it}",
+  "condition": "without",
+  "run": 3,
+  "method": "agent reading files: headless CLI session in a working copy outside the repo",
+  "session_shape": "with: one session per business (6 questions); without: one session, 30 questions",
+  "prompt_file": "eval/prompts/without-files.md",
+  "prompt_file_sha256_first12": "68b985a1618a",
+  "repo_commit": "f339ef0",
+  "prompt_note": "system text and session text sent together as one prompt (no separate system field on the command line)",
+  "command": [
+    "codex",
+    "exec",
+    "--skip-git-repo-check",
+    "--ephemeral",
+    "-C",
+    "~/ops-runs/codex/without_run3/all",
+    "-o",
+    "~/ops-runs/codex/without_run3/_out_all.md",
+    "-"
+  ],
+  "sessions": [
+    {
+      "session": "all",
+      "started": "2026-12-08T14:10:22",
+      "questions": 30,
+      "missing_ids": [],
+      "files_changed_in_working_copy": [],
+      "exit_code": 0
+    }
+  ],
+  "date": "2026-12-08"
+}

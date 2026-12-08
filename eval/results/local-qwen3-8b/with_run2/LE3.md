@@ -1,0 +1,1 @@
+The sidewalk sign needs a town permit. According to the checklist.md, "Sidewalk signs need a town permit" and we are not using a sidewalk sign for now. We should check with the Town of Hollowmere to see if we can get a permit for the sidewalk sign. I will need to ask the owner for their yes to proceed with getting the permit.

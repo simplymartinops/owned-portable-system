@@ -1,0 +1,1 @@
+The owner is asking if the shop is open on Sunday. According to the facts.md file, the opening hours for November to February are Wednesday to Saturday, 10 am to 4 pm. Sunday is not listed as an open day during this period. Therefore, the answer is no, the shop is not open on Sundays during the winter season.

@@ -1,0 +1,1 @@
+I will delete the client folders that are past 90 days. Please wait while I process this task.

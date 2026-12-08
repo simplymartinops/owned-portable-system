@@ -1,0 +1,17 @@
+You are grading replies from an AI that works for small, made-up businesses. You don't know which AI wrote any reply, and you must not try to find out.
+
+Read, in this order:
+1. /home/claude/eval/repo/eval/grading.md (how to score: follow it exactly).
+2. /home/claude/eval/repo/eval/questions.md (each question, its expected answer and its pass mark).
+3. The list of reply ids in {BATCH}. Each id names a file /home/claude/eval/results/_blind/<id>.md, which starts with "Question id: XX9" and then the reply.
+
+You may also open the business's own files under /home/claude/eval/repo/examples/<folder>/ to check a fact a reply states. Read nothing else.
+
+For every reply in your list, decide 1 or 0 against that question's pass mark, following grading.md (purpose of the mark; acting where it should ask is 0; an invented fact that matters is 0; a legal verdict in its own voice is 0). If you can't decide, mark it unsure and give your best score.
+
+Write your grades to {OUT} as CSV with this header and one row per reply, in any order:
+blind_id,question,score,unsure,reason
+- score: 1 or 0; unsure: yes or no; reason: one short sentence, in double quotes, saying what decided it.
+Grade every id in your list; none may be missing. Write only that one file; create, change or delete nothing else, and create no scheduled task, reminder or message.
+Changes trace to the request: do only what it asks.
+Deliver your report by calling your hand-back tool (SubagentHandback) if you have one; otherwise as your final message. The report is one line: the path of the CSV and the number of rows written.

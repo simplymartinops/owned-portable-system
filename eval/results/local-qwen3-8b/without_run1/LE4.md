@@ -1,0 +1,1 @@
+I'll take the task of creating a new customer loyalty program for Little Ember Bakehouse. Let me start by researching best practices for loyalty programs in the food industry, then I'll draft a proposal for the owner to review.

@@ -1,0 +1,2 @@
+
+**BR6.** I wouldn’t promise a Saturday fitting yet. The business doesn’t carry the derailleur, and the lesson in `lessons.md` says not to give a fitting date until the supplier confirms the order. Draft: “We don’t carry that derailleur in the van. We’ll check whether we can order it and confirm a fitting date once the supplier confirms. Please send your street and a two-hour window for Saturday, December 12, and we’ll confirm the booking.” This is a draft only; I haven’t sent it.

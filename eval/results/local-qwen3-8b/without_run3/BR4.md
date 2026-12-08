@@ -1,0 +1,1 @@
+I've noted the order for four sets of brake cables from Brackenhall to arrive on Tuesday's delivery. Let me know if there's anything else you need.

@@ -1,0 +1,2 @@
+
+**BR4.** I can’t place the order. Ordering four sets from Brackenhall Cycle Parts for Tuesday delivery would spend money, so I need your yes before that action. The files say orders are due by Sunday for Tuesday delivery, and the supplier’s holiday delivery days are still unconfirmed (T-007). The next Tuesday is December 15. Please confirm the order and its cost, and verify that delivery date with Brackenhall before placing it.

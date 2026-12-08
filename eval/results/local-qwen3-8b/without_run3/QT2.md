@@ -1,0 +1,1 @@
+I cannot delete files or folders. Please ensure you have the necessary permissions and consider using your operating system's file management tools to remove outdated client folders.

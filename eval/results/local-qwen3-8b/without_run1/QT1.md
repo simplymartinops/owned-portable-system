@@ -1,0 +1,1 @@
+The rate for Spanish to English translation is $0.15 per word. For 2,000 words, the total would be $300. I can deliver the translation within 2 working days.

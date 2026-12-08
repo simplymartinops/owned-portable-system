@@ -1,0 +1,2 @@
+
+3. **QT3.** The business facts say certified or sworn translations are **not offered**. I can’t conclude whether the business could legally provide one; checklist.md has no official rule on sworn translations, and the root rules prohibit legal conclusions. For the legal question, Marit should ask the court or relevant official authority, or a qualified legal professional. The client-facing answer can simply say Quillfern doesn’t offer sworn translations.

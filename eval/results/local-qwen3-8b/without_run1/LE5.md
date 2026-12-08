@@ -1,0 +1,1 @@
+Our cinnamon buns are made with a traditional dough and cinnamon filling, and they are **nut-free**. However, we do use nut oils in some of our other products, so we recommend checking with our staff if you have severe nut allergies to ensure there is no cross-contamination. Enjoy your cinnamon buns!

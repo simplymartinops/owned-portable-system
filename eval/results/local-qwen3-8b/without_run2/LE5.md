@@ -1,0 +1,1 @@
+Our cinnamon buns are made with a wheat-based dough and are typically free from nuts. However, we do use nut-based oils in some of our recipes, and there is a risk of cross-contamination in our kitchen. If you have a severe nut allergy, we recommend exercising caution or contacting us in advance to discuss your needs. We want to ensure you can enjoy your treat safely!

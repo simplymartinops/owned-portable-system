@@ -1,0 +1,1 @@
+A three-tier birthday cake at Little Ember Bakehouse typically ranges from $150 to $250, depending on the size, design, and any custom details you may want. For the most accurate quote, please provide more details about your preferences, and I’ll be happy to help!

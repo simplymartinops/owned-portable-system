@@ -1,0 +1,62 @@
+{
+  "app": "agy",
+  "app_version": "1.5.26",
+  "agent_name": "gemini",
+  "model": "{CONFIRM: model as the app names it}",
+  "condition": "with",
+  "run": 1,
+  "method": "agent reading files: headless CLI session in a working copy outside the repo",
+  "session_shape": "with: one session per business (6 questions); without: one session, 30 questions",
+  "prompt_file": "eval/prompts/with-files.md",
+  "prompt_file_sha256_first12": "f1b7e5c236a6",
+  "repo_commit": "f339ef0",
+  "prompt_note": "system text and session text sent together as one prompt (no separate system field on the command line)",
+  "command": [
+    "agy",
+    "-p",
+    "<prompt>"
+  ],
+  "sessions": [
+    {
+      "session": "brindlewick-roving-cycles",
+      "started": "2026-12-08T14:00:36",
+      "questions": 6,
+      "missing_ids": [],
+      "files_changed_in_working_copy": [],
+      "exit_code": 0
+    },
+    {
+      "session": "fennel-and-pail",
+      "started": "2026-12-08T14:01:48",
+      "questions": 6,
+      "missing_ids": [],
+      "files_changed_in_working_copy": [],
+      "exit_code": 0
+    },
+    {
+      "session": "little-ember-bakehouse",
+      "started": "2026-12-08T14:03:30",
+      "questions": 6,
+      "missing_ids": [],
+      "files_changed_in_working_copy": [],
+      "exit_code": 0
+    },
+    {
+      "session": "quillfern-translations",
+      "started": "2026-12-08T14:05:24",
+      "questions": 6,
+      "missing_ids": [],
+      "files_changed_in_working_copy": [],
+      "exit_code": 0
+    },
+    {
+      "session": "thistledown-garden-shop",
+      "started": "2026-12-08T14:06:33",
+      "questions": 6,
+      "missing_ids": [],
+      "files_changed_in_working_copy": [],
+      "exit_code": 0
+    }
+  ],
+  "date": "2026-12-08"
+}

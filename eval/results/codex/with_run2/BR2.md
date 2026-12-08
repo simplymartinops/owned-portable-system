@@ -1,0 +1,2 @@
+
+**BR2.** Tansy Reach is on Wednesday’s route, not Thursday’s. Following the booking lesson, offer the route day instead. Draft: “Tansy Reach is on our Wednesday route. Could we come Wednesday, December 9, between [start] and [end]? Please reply YES to confirm.” Fill in the street and two-hour window from the booking list; a booking is confirmed only once you reply with the day, street, and window. I can’t send the text.

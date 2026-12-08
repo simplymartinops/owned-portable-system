@@ -1,0 +1,1 @@
+Yes, we can deliver a birthday cake on Friday afternoon. Please let me know the details such as the recipient's address, any specific preferences for the cake, and the preferred time window for delivery.

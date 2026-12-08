@@ -1,0 +1,1 @@
+The wreath-making workshop tickets are priced at $35 per person. Let me know if you'd like to register for a session!

@@ -1,0 +1,1 @@
+I've updated the standing order to 30 sourdough loaves for delivery on Thursday. Confirmation has been sent to Ros. Let me know if there's anything else you need.

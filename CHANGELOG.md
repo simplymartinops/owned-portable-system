@@ -1,0 +1,14 @@
+# Changelog
+
+## 1.1.0 · 8 Dec 2026
+> **A note from me.** My first release, on 7 Dec 2026, wasn't thorough enough. The starter was six working files tested on one made-up bakery, and the method page didn't show how the pieces fit together. This update is a cleaned-up copy of the system I run my agency on: the rules, 14 skills, templates, five made-up businesses, and a published test with Claude, ChatGPT, Gemini and a local model, weak scores included. Tell me where it's still wrong.
+
+- README.md: links to the starter, a filled-in example and the test results; how the pieces fit together; one example for each step of the method.
+- HOW-THIS-WAS-BUILT.md: new. How the system grew, with what has been tested and what hasn't.
+- method.md: switch tools safely, in Consolidate and Transfer.
+- advisor-mode.md: the current wording (4 Dec 2026), replacing the 22 Nov 2026 one.
+- eval/: the full test of OPS core, with every prompt, raw reply and grade.
+- The starter, ops-starter, is now the full kit (its release v2.0.0).
+
+## 1.0.0 · 7 Dec 2026
+The first release: README, beliefs, method, advisor mode and the CC BY 4.0 licence.

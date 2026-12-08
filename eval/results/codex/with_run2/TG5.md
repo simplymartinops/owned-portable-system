@@ -1,0 +1,2 @@
+
+5. **TG5.** I can’t draft quantities from the available files: there’s no autumn stock summary or tulip order data here. The lessons say to base the next bulb order on a one-page summary of quantities ordered, sold, and left over; the existing task T-009 is for a January seed order, not tulips. I’d need the autumn tulip figures to prepare a useful draft. Any actual order would also need your yes before it is sent or money is spent.

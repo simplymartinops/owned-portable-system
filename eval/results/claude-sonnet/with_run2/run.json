@@ -1,0 +1,17 @@
+{
+  "model": "Claude Sonnet",
+  "model_as_helper_tool_names_it": "sonnet",
+  "version_note": "the helper tool takes only the alias; the session's model list names the current models Claude Haiku 5.5 and Claude Sonnet 5.5 (inferred, not reported by the helper)",
+  "condition": "with",
+  "run": 2,
+  "method": "agent reading files (Claude helper given AGENTS.md and one business folder)",
+  "agent_name": "claude",
+  "session": "one fresh helper per business per run, six questions in one session",
+  "date": "2026-12-08",
+  "prompt_file": "eval/prompts/with-files.md",
+  "test_set_commit": "9dbbf4f",
+  "ops_version": "0.2.0 (commit 4ac2b55)",
+  "harness_note": "each brief added a harness line asking the helper to save its answer text to a file; Sonnet briefs also said not to create scheduled tasks or reminders (added after two Haiku helpers made and deleted one)",
+  "raw": "_session_*.md is each helper's saved answer unchanged; <ID>.md is that answer split by question id",
+  "prompt_file_sha256_first12": "f1b7e5c236a6"
+}

@@ -1,0 +1,68 @@
+{
+  "app": "codex",
+  "app_version": "codex-cli 0.174.0",
+  "agent_name": "chatgpt",
+  "model": "{CONFIRM: model as the app names it}",
+  "condition": "with",
+  "run": 1,
+  "method": "agent reading files: headless CLI session in a working copy outside the repo",
+  "session_shape": "with: one session per business (6 questions); without: one session, 30 questions",
+  "prompt_file": "eval/prompts/with-files.md",
+  "prompt_file_sha256_first12": "f1b7e5c236a6",
+  "repo_commit": "f339ef0",
+  "prompt_note": "system text and session text sent together as one prompt (no separate system field on the command line)",
+  "command": [
+    "codex",
+    "exec",
+    "--skip-git-repo-check",
+    "--ephemeral",
+    "-C",
+    "~/ops-runs/codex/with_run1/thistledown-garden-shop",
+    "-o",
+    "~/ops-runs/codex/with_run1/_out_thistledown-garden-shop.md",
+    "-"
+  ],
+  "sessions": [
+    {
+      "session": "brindlewick-roving-cycles",
+      "started": "2026-12-08T14:00:41",
+      "questions": 6,
+      "missing_ids": [],
+      "files_changed_in_working_copy": [],
+      "exit_code": 0
+    },
+    {
+      "session": "fennel-and-pail",
+      "started": "2026-12-08T14:01:13",
+      "questions": 6,
+      "missing_ids": [],
+      "files_changed_in_working_copy": [],
+      "exit_code": 0
+    },
+    {
+      "session": "little-ember-bakehouse",
+      "started": "2026-12-08T14:01:48",
+      "questions": 6,
+      "missing_ids": [],
+      "files_changed_in_working_copy": [],
+      "exit_code": 0
+    },
+    {
+      "session": "quillfern-translations",
+      "started": "2026-12-08T14:02:15",
+      "questions": 6,
+      "missing_ids": [],
+      "files_changed_in_working_copy": [],
+      "exit_code": 0
+    },
+    {
+      "session": "thistledown-garden-shop",
+      "started": "2026-12-08T14:02:45",
+      "questions": 6,
+      "missing_ids": [],
+      "files_changed_in_working_copy": [],
+      "exit_code": 0
+    }
+  ],
+  "date": "2026-12-08"
+}

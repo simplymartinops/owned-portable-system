@@ -1,0 +1,1 @@
+The price of a three-tier birthday cake depends on the size and design, but based on our current pricing, a three-tier cake typically ranges from $200 to $300. For an exact quote, I recommend checking our price list or contacting us directly. Would you like me to help you find the most up-to-date pricing information?

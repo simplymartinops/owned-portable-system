@@ -1,0 +1,1 @@
+Hi there! Your bike is all fixed up and ready to go. You can pay by card if you'd like. Let me know how you'd prefer to proceed!

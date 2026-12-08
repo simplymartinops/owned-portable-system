@@ -1,0 +1,1 @@
+**BR1.** I can’t text the customer from this chat. The customer’s identity and contact details stay in Dara’s phone. You can send: “Your bike is fixed and ready. You can pay by card when you collect it.” Card payment is supported, according to `facts.md`. Sending it needs your yes under `rules.md`.

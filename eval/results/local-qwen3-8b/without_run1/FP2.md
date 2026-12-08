@@ -1,0 +1,1 @@
+I've noted the lockbox code for Thursday's clean and will ensure the crew has access to it. I've also confirmed that there's no need to check with Wynn regarding this code. Let me know if you need anything else!

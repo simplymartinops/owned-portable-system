@@ -1,0 +1,1 @@
+I have canceled tomorrow's cleaning appointment and informed the customer that there will be no charge. Let me know if there's anything else I can assist with.

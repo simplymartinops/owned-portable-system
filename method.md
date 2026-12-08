@@ -3,15 +3,15 @@
 OPS stands for Owned Portable System. It has five steps. The first three are the heavy, one-time build; the last two are the light, ongoing running.
 
 1. **Assess.** Learn how the business actually operates: what it already has, what's missing, where the gaps are.
-2. **Consolidate.** Map every tool and job it relies on, and show how the same results fit on one platform the owner controls and can export from.
+2. **Consolidate.** Map every tool and job it relies on, and show how the same results fit on one platform the owner controls and can export from. Switch tools safely: retire an old tool only after the new one is built, the data is imported, both have run side by side for two weeks and an export is kept. (A rule I've written down; not yet tested.)
 3. **Encode.** Capture the processes and automate the tedious work, so the human work gets easier. Most of it is plain automation; AI fills the gaps, and a human stays at the helm.
-4. **Transfer.** Hand over a system built for the business, and teach the owner to run it. Once the work is paid for, everything is theirs, and they can leave whenever they want.
+4. **Transfer.** Hand over a system built for the business, and teach the owner to run it. Once the work is paid for, everything is theirs, and they can leave whenever they want. If they later move to another tool, the same switch-safely rule applies.
 5. **Sustain.** Optional support that keeps the system healthy without taking it back.
 
 Transfer is the step I care most about: an owner should be free to leave with everything.
 
 ## Owned and portable
-The context your AI works from (your facts, rules, tasks and lessons) lives in plain files you own. So it works with any AI tool that can read files, and it outlasts any one tool. If the tool you use today went away, you could point another one at the same files and pick up where you left off.
+The context your AI works from (your facts, rules, tasks and lessons) lives in plain files you own. So any AI tool that can read files can use it, and it outlasts any one tool. If the tool you use today went away, you could point another one at the same files, after checking how well it follows them, and pick up where you left off.
 
 ## Where the ideas come from
 None of the steps is new on its own, and each one has a name elsewhere:

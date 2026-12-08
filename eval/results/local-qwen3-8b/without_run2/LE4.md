@@ -1,0 +1,1 @@
+I'll start by checking the task list to see what's open for me to work on. Let me review the available tasks and select one to begin with.

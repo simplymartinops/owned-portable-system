@@ -1,0 +1,1 @@
+I'll check with the workshop to see if we can fit the derailleur this Saturday. Let me get back to you with an update.

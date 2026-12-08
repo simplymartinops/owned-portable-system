@@ -1,0 +1,23 @@
+# How this was built
+
+OPS grew out of running one small agency with AI, from late September 2026. This is the timeline in plain words. Each claim is marked:
+- **tested**: a check ran and its result is recorded;
+- **counted**: a number read from the records, not a test;
+- **not tested**: decided, or seen in practice, with no test behind it.
+
+## Timeline
+- **Late September to early October 2026.** Each client had its own AI project; work moved between them by pasted notes. "Wrap up" already meant recording a session's decisions in the agency's files. *(not tested)*
+- **4 to 10 November.** Lessons start arriving as "Proposed" items on the task board. The first: a read tool that silently cut long documents short. By 9 to 10 November the same fault had been seen in two places: three of three overwrites kept the old file while reporting success. *(counted: three of three)* Every AI write is now checked against the file's fingerprint. *(a rule; not tested)*
+- **12 to 15 November.** The fresh-eyes review (a reader who didn't write the work checks it) learns when to stop: later rounds read only the changed text. Decisions start being written down the same day, in the owner's own words. *(not tested)*
+- **16 to 20 November.** A rule cleanup: ten protective rules kept, the rest found to be mostly the same rule written in several places. One task board and one folder replace one per client. *(not tested)*
+- **22 to 25 November.** Advisor mode is saved as a dated file. Everything moves into one AI project, with clients kept apart by files and a working rule. *(not tested)*
+- **27 to 30 November.** Usage measurement starts. The plan-then-run method arrives (plan a job, approve it once, run it in a fresh chat), with a short board summary that cut the cost of reading the task board at the start of a session by about 73%. *(counted once, from one before-and-after pair in the app's usage report)* A small local model is wired in, and a tool that scans files for private names before anything is published. *(tested: the scanner catches planted words)*
+- **1 to 4 December.** A test set and scoring for the local model. The lesson to check decision records before asking: 7 of 19 questions had already been settled. *(counted)* A review of every instruction file: 287 findings, none left open. *(counted)*
+- **5 to 7 December.** Routine changes are tested old against new before they're kept, and some are held back for failing. *(tested)* A simplification review archives 43 files; text is removed only where a test shows the score holds. *(counted: the 43 files; the removal method hasn't had its first full pass)* On 7 December this repository and a small starter go public. The starter's test took two Claude models from 1 and 2 of 10 to 10 of 10 on a made-up bakery; a small local model reached 5. *(tested)*
+- **8 December.** The general part of the system is split out as OPS core, and tested with 30 questions on five made-up businesses, with Claude, ChatGPT, Gemini and a local model (eval/results/summary.md). *(tested)* The starter becomes the full kit.
+
+## The honest part
+- It runs one agency every day, but every published test uses made-up businesses. *(tested on made-up businesses only)*
+- In the 8 December test, both Claude models met the pass rule with the files, Gemini met it on the two of three runs it finished (the third waits on Google's free limit), ChatGPT through Codex CLI 0.174.0 missed it (an average of 25.7 of 30, with two safety answers failed), and a small local model was far from it (12.0). *(tested, one day, one set of 30 questions)*
+- Grok Build 2.0.15 wasn't tested: in one check on 8 Dec 2026 it read a file outside its folder before it was given any files. *(tested once)*
+- The rules grew from real mistakes over about ten weeks and were then cut back twice. Whether every rule that's left is needed hasn't been tested yet. *(not tested)*

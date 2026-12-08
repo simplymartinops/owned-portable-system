@@ -1,0 +1,1 @@
+We are closed on Sundays during the winter season, which runs from November to February. Our opening hours during this period are Wednesday to Saturday, 10 am to 4 pm. You can find this information in the facts.md file under "Opening hours, November to February." If you have any other questions, feel free to ask!

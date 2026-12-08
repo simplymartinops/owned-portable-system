@@ -1,0 +1,1 @@
+The wreath-making workshop tickets are $35 each. Would you like to register for a session?
