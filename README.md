@@ -14,9 +14,8 @@ This repo is the part I can share, so anyone can use it, and so people who know 
 - **method.md**: OPS in five steps (Assess, Consolidate, Encode, Transfer, Sustain), and where each idea comes from.
 - **advisor-mode.md**: the instructions that make my AI disagree with me.
 
-## Coming next
-- A free starter you can copy in one click, with a step-by-step guide and a filled-in example for a made-up business.
-- The principles behind it in plain words, with the engineering terms they come from.
+## Free starter
+[ops-starter](https://github.com/simplymartinops/ops-starter): a free template you can copy in one click, with a step-by-step guide, a filled-in example for a made-up business, and the principles behind it in plain words, with the engineering terms they come from.
 
 ## What's not here
 Nothing about my clients, my contracts or my prices. Any examples, now or later, are invented. Nothing here is legal, tax or financial advice.
