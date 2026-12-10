@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.2.0 · 10 Dec 2026
+- README.md: links the starter's new plain-words guide to AI, ai-basics.md.
+- HOW-THIS-WAS-BUILT.md: the 10 December entry (a tester's feedback, save as you go; the skill headers fixed).
+- The starter is at 2.1.0: skill headers fixed so every skill passes the checker in Anthropic's skill-creator skill, the skills grouped into a core and three packs, and save-as-you-go in place of saving only at wrap-up (see its CHANGELOG).
+
 ## 1.1.0 · 8 Dec 2026
 > **A note from me.** My first release, on 7 Dec 2026, wasn't thorough enough. The starter was six working files tested on one made-up bakery, and the method page didn't show how the pieces fit together. This update is a cleaned-up copy of the system I run my agency on: the rules, 14 skills, templates, five made-up businesses, and a published test with Claude, ChatGPT, Gemini and a local model, weak scores included. Tell me where it's still wrong.
 
