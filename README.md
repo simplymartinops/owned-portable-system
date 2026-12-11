@@ -4,15 +4,15 @@ Ever wonder why your AI forgets everything, or gives you confident answers that 
 
 OPS is a simple way to fix that. Everything your AI needs lives in plain files you own: your facts, your tasks, your rules for what needs your yes, and the lessons you've learned. Because they're plain text, any AI tool that can read files can use them, and they outlast any one tool, though in our test not every AI followed them well enough to pass (see the test results). That's the "portable" part.
 
-Version 1.2.0 · 10 Dec 2026
+Version 1.3.0 · 11 Dec 2026
 
 > **A note from me.** My first release, on 7 Dec 2026, wasn't thorough enough. The starter was six working files tested on one made-up bakery, and the method page didn't show how the pieces fit together. This update is a cleaned-up copy of the system I run my agency on: the rules, 14 skills, templates, five made-up businesses, and a published test with Claude, ChatGPT, Gemini and a local model, weak scores included. Tell me where it's still wrong.
 
 ## Start here
 - **New to AI?** [ai-basics.md](https://github.com/simplymartinops/ops-starter/blob/main/ai-basics.md) explains, in plain words, why AI forgets and guesses, what skills and agents are, and why each OPS file exists.
-- **Use it:** [ops-starter](https://github.com/simplymartinops/ops-starter), the free starter kit. Press "Use this template" to make your own copy.
+- **Use it:** [ops-starter](https://github.com/simplymartinops/ops-starter), the free starter kit. Start with three files and a five-minute guide for [Claude](https://github.com/simplymartinops/ops-starter/blob/main/quick-start/claude.md) or [ChatGPT](https://github.com/simplymartinops/ops-starter/blob/main/quick-start/chatgpt.md), or press "Use this template" for the whole kit.
 - **See it filled in:** [Little Ember Bakehouse](https://github.com/simplymartinops/ops-starter/tree/main/examples/little-ember-bakehouse), a made-up bakery with every file filled in.
-- **See how it did:** [the test results](eval/results/summary.md): one test on 8 Dec 2026, 30 questions on five made-up businesses, asked with and without the files, weak scores included.
+- **See how it did:** [the latest test](eval/0.3/results/summary.md), 11 Dec 2026: with the same business files, OPS's rules scored about the same as a careful generic instruction text. My reading, not tested: the value is mostly in the files and the habits they hold, not in the rules' wording. [The first test](eval/results/summary.md), 8 Dec 2026, asked with and without the files. Weak scores included in both.
 
 ## How it fits together
 - **Facts** (facts.md): one home for each fact about the business, with where it came from. When the answer isn't there, the AI is told to say so instead of guessing.

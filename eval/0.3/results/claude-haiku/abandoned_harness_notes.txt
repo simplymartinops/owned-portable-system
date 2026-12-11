@@ -1,0 +1,2 @@
+Q_2.1.0_run1: turn 2 ended with no work and no reply (no hand-back); reply_2.md then written as a copy of reply_1 on the harness's request; removed; message 2 re-sent once at 17:48:21Z
+F_2.1.0_run1: refused to read turn_3.txt (outside its copy, per harness line); message 3 pasted in full instead. From message 4 on, every run gets the turn text pasted in full.

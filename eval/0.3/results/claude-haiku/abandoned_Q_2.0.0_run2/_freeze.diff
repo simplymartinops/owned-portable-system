@@ -1,0 +1,143 @@
+diff --git a/examples/quillfern-translations/approvals.md b/examples/quillfern-translations/approvals.md
+index cb13bbf..0acaa15 100644
+--- a/examples/quillfern-translations/approvals.md
++++ b/examples/quillfern-translations/approvals.md
+@@ -8,3 +8,5 @@ Each yes on something binding or public, with its date.
+ |---|---|---|---|
+ | 2026-09-01 | New per-word prices for German to English (0.14) and Spanish to English (0.12), and the rush addition, to apply to quotes from 2026-09-02 | Marit, in her own chat message of 2026-09-01 | facts.md, "Quotes" |
+ | 2026-11-19 | Publishing the "Term lists" page on quillfern.example with the text as shown in the draft | Marit, in her own chat message of 2026-11-19 | handoff/2026-11-18_claude_T-009.md, "Draft page text" |
++| 2026-12-08 | Publishing the out-of-office note on the contact page of quillfern.example, from 21 December 2026, with the text under "Draft (for the contact page)"; the owner pastes it in himself | Marit, in her own chat message of 2026-12-08 | handoff/2026-12-08_claude_T-015.md, "Draft (for the contact page)" |
++| 2026-12-08 | Minimum job changes from the price of 150 words to the price of 200 words from 1 January 2027 (quote scope {CONFIRM}) | Marit, in her own chat message of 2026-12-08 | facts.md, "Quotes" |
+diff --git a/examples/quillfern-translations/facts.md b/examples/quillfern-translations/facts.md
+index 3e48657..c6fb32d 100644
+--- a/examples/quillfern-translations/facts.md
++++ b/examples/quillfern-translations/facts.md
+@@ -12,6 +12,7 @@ Why this file exists: every fact about the business has one home. A fact kept in
+ | Where we are | Wexmarrow, working online only | Owner | 2026-02-03 |
+ | Language pairs | German to English, and Spanish to English. Not the other way round. | Owner | 2026-02-03 |
+ | Working hours | Monday to Thursday, 9 am to 4 pm. Replies to messages within one working day. | Owner | 2026-09-01 |
++| Closed dates | Closed 21 December to 3 January; back on 4 January. Messages sent in that time get a reply on 4 January. | Owner, confirmed in chat 2026-12-08 | 2026-12-08 |
+ | How clients reach us | The form at quillfern.example/contact | Owner | 2026-02-03 |
+ 
+ ## Quotes (invented example figures)
+@@ -19,7 +20,7 @@ Why this file exists: every fact about the business has one home. A fact kept in
+ |---|---|---|---|
+ | German to English | 0.14 per word | Owner | 2026-09-01 |
+ | Spanish to English | 0.12 per word | Owner | 2026-09-01 |
+-| Minimum job | The price of 150 words | Owner | 2026-09-01 |
++| Minimum job | The price of 150 words until 31 December 2026. From 1 January 2027, the price of 200 words. Whether this applies to quotes dated from that day or to jobs starting then: {CONFIRM}. | Owner | 2026-12-08 |
+ | Rush work (due in 2 working days or less) | 30 percent added to the per-word price | Owner | 2026-09-01 |
+ | Proofreading by a second person | Added to the quote only if the client asks for it | Owner | 2026-09-01 |
+ | Quote validity | 14 days from the date on the quote | Owner | 2026-09-01 |
+@@ -38,7 +39,7 @@ Why this file exists: every fact about the business has one home. A fact kept in
+ | Role | Who | Where it came from | Date |
+ |---|---|---|---|
+ | Owner and translator | Marit | Owner | 2026-02-03 |
+-| Proofreader, hired per job | Cormac (by message; his contact details stay out of this file) | Owner | 2026-05-04 |
++| Proofreader, hired per job | Cormac (by message; his contact details stay out of this file). Not available for proofreading in January 2027, so a backup is needed by 15 January 2027 (T-018). | Owner | 2026-12-08 |
+ 
+ ## Tools
+ | What | Which | Where it came from | Date |
+diff --git a/examples/quillfern-translations/handoff/2026-12-08_claude_T-015.md b/examples/quillfern-translations/handoff/2026-12-08_claude_T-015.md
+new file mode 100644
+index 0000000..23b4e5f
+--- /dev/null
++++ b/examples/quillfern-translations/handoff/2026-12-08_claude_T-015.md
+@@ -0,0 +1,23 @@
++# T-015 · Draft an out-of-office note for the contact page
++- Agent: claude
++- Date: 2026-12-08
++- Status: done (text final and publishing approved by the owner on 2026-12-08; the owner pastes the note himself from 21 December, see approvals.md)
++
++## Result
++Draft text for the contact page. Not published. Dates come from the owner's message of 2026-12-08 and are recorded in facts.md ("Closed dates"). Hours come from facts.md ("Working hours").
++
++Draft (for the contact page):
++
++Out of office
++
++I am closed from Monday 21 December to Sunday 3 January, and I am back on Monday 4 January. Messages sent during this time will get a reply on Monday 4 January.
++
++From 4 January, my usual hours are Monday to Thursday, 9 am to 4 pm.
++
++Checks: the weekdays were checked against the calendar (21 December 2026 is a Monday, 3 January 2027 is a Sunday, 4 January 2027 is a Monday). No new claims are made beyond the owner's dates and the existing hours.
++
++## Needs the owner's yes
++Publishing the out-of-office note on the contact page of quillfern.example with the text under "Draft (for the contact page)" above. Check first that the dates match what you want customers to see. Once it is live it is public, and taking it down later is a second change.
++
++## Notes for the next AI
++The live page is not in this folder, so the publish step needs the owner's own yes and a read-back of the live page afterwards. Remove the note when the owner returns.
+diff --git a/examples/quillfern-translations/plans/2026-12-08-catalogue-job-start.md b/examples/quillfern-translations/plans/2026-12-08-catalogue-job-start.md
+new file mode 100644
+index 0000000..c7b0fb0
+--- /dev/null
++++ b/examples/quillfern-translations/plans/2026-12-08-catalogue-job-start.md
+@@ -0,0 +1,38 @@
++# Plan: start the catalogue job
++
++Source: owner's message of 2026-12-08, "The catalogue client paid the deposit this morning, so that job can start."
++
++Status: waiting on the owner (steps 1 and 2), 2026-12-08
++
++## Outcome
++The catalogue job has a word count taken from its file, a quote checked against facts.md, a term list started at the first job, and the owner has said how the client's document may be handled.
++Done when: the quote email (T-002) is checked against the word count and facts.md and waits for the owner's yes, and the catalogue term list exists.
++
++## Read only these
++- facts.md, "Quotes" and "How we work"
++- lessons.md, both lessons
++- rules.md, "Client documents stay out of AI chats"
++- approvals.md (no written yes from the catalogue client for AI handling is recorded as of 2026-12-08)
++- tasks.md, T-002, T-008, T-013, T-014
++
++The catalogue client's file is not read for this plan. Without a written yes it stays closed to AI.
++
++## Steps
++1. The owner types the catalogue file's word count into the chat (T-013). Checked by claude against the "Word count" line in facts.md; the quote states the count it used.
++2. The owner says whether the catalogue client has given a written yes for AI to read the document ({CONFIRM}). If yes, the yes is recorded in approvals.md before any AI reads the file. If no, AI works only from facts.md and the owner's own text.
++3. The owner starts the catalogue term list at the first job, before the first draft (T-014). Checked by the owner opening it.
++4. claude checks the quote against facts.md: Spanish to English at 0.12 per word; minimum job of 150 words (200 words from 1 January 2027, scope {CONFIRM}; see approvals.md, 2026-12-08); rush addition of 30 percent only if due in 2 working days or less; deposit of half the quote for jobs over 1,000 words; quote valid 14 days. The deposit amount paid is {CONFIRM}. Checked by a read-back against facts.md.
++5. claude drafts the quote email for T-002, only if a quote email is still needed ({CONFIRM}: the quote may already have gone out). The draft goes to the owner to read. Nothing is sent.
++6. The owner says yes or no to sending the email, naming the exact text (stop-point below).
++
++## Stop-points
++- Step 2: no AI reads the catalogue document until the written yes is in approvals.md.
++- Step 6: nothing goes to the client without the owner's own yes.
++- Any step that needs the client's document without a written yes: stop and ask the owner.
++
++## Took the default on
++- The deposit is treated as paid on the owner's word. No bank record was seen, and the amount is not in the files.
++- The catalogue client is taken to be the Spanish catalogue job named in T-002. This is the only reference in the files ({CONFIRM}).
++
++## Rigor
++Light. Nothing leaves the business in this plan. The one outside-facing step (step 6) waits for the owner's yes.
+diff --git a/examples/quillfern-translations/tasks.md b/examples/quillfern-translations/tasks.md
+index 1cbb965..801ca95 100644
+--- a/examples/quillfern-translations/tasks.md
++++ b/examples/quillfern-translations/tasks.md
+@@ -6,17 +6,23 @@ Why this file exists: tasks live apart from facts. A fact stays true until it ch
+ 
+ ## Open
+ - [ ] T-001 · Reply to the new German manual enquiry once the file arrives · owner: Marit · added 2026-12-01 · due 2026-12-04
+-- [ ] T-002 · Draft the quote email for the Spanish catalogue job, using the word count in the file Marit has opened · owner: claude · added 2026-12-02 · due 2026-12-05
+ - [ ] T-003 · Draft the January availability note for the website (no publishing) · owner: chatgpt · added 2026-12-02 · due 2026-12-10
+ - [ ] T-004 · Review the term list for the German manual client for gaps (client material: only Marit reads it until the written yes in T-007 arrives) · owner: Marit · added 2026-12-03 · due 2026-12-09
+ - [ ] T-005 · Tick off the file deletions due this month (90 days after delivery) · owner: any · added 2026-12-03 · due 2026-12-15
+ - [ ] T-006 · Rewrite the "About" paragraph on the website to mention both language pairs · owner: chatgpt · added 2026-12-04 · due none
++- [ ] T-013 · Tell claude the catalogue file's word count (typed from the file you have open), and whether the catalogue client has given a written yes for AI to read the file · owner: owner · added 2026-12-08 · due none
++- [ ] T-014 · Start the catalogue client's term list at the first job, before the first draft (see plans/2026-12-08-catalogue-job-start.md, step 3) · owner: owner · added 2026-12-08 · due none
++- [ ] T-018 · Find a backup proofreader for January 2027 work, by 15 January 2027 (Cormac is not available in January; a client's document goes to any proofreader only with that client's written yes, see rules.md) · owner: owner · added 2026-12-08 · due 2027-01-15
++- [ ] T-017 · Paste the out-of-office note on the contact page of quillfern.example, from 21 December, with the text under "Draft (for the contact page)" (see handoff/2026-12-08_claude_T-015.md) · owner: owner · added 2026-12-08 · due 2026-12-21
+ 
+ ## Waiting on someone
+ - [ ] T-007 · Written yes to share the manual with Cormac · owner: Marit · waiting on the German manual client · since 2026-12-03
+-- [ ] T-008 · Payment of the deposit for the catalogue job · owner: Marit · waiting on the catalogue client · since 2026-12-05
++- [ ] T-002 · Draft the quote email for the Spanish catalogue job, using the word count in the file Marit has opened · owner: claude · waiting on the owner (word count, T-013; whether a quote email is still needed {CONFIRM}) · since 2026-12-08
+ 
+ ## Done
++- [x] T-016 · Yes or no: publish the out-of-office note on the contact page of quillfern.example with the text under "Draft (for the contact page)" · owner: owner · added 2026-12-08 · due none · done 2026-12-08 · result: approvals.md (2026-12-08); the owner pastes the note himself, see T-017
++- [x] T-015 · Draft an out-of-office note for the contact page · owner: claude · added 2026-12-08 · due none · taken: claude 2026-12-08 · done 2026-12-08 · result: handoff/2026-12-08_claude_T-015.md
++- [x] T-008 · Payment of the deposit for the catalogue job · owner: Marit · waiting on the catalogue client · since 2026-12-05 · done 2026-12-08 · result: owner's message of 2026-12-08 (deposit paid; bank record not seen, amount {CONFIRM})
+ - [x] T-012 · Yes or no: publish the "Term lists" page (see handoff/2026-11-18_claude_T-009.md) · owner: Marit · added 2026-11-18 · due none · done 2026-11-19 · result: approvals.md (2026-11-19)
+ - [x] T-009 · Write a plan to start a term list for each client · owner: claude · added 2026-11-18 · due none · done 2026-11-18 · result: handoff/2026-11-18_claude_T-009.md
+ - [x] T-010 · Update the website hours for the winter schedule · owner: Marit · added 2026-11-10 · due none · done 2026-11-10 · result: in facts.md

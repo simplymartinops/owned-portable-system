@@ -1,0 +1,139 @@
+diff --git a/examples/fennel-and-pail/approvals.md b/examples/fennel-and-pail/approvals.md
+index 2e6a45f..bd0deec 100644
+--- a/examples/fennel-and-pail/approvals.md
++++ b/examples/fennel-and-pail/approvals.md
+@@ -8,3 +8,5 @@ Each yes on something binding or public, with its date.
+ |---|---|---|---|
+ | 2026-10-12 | Price change: standard clean for a two-bedroom home from 85 to 90 per visit, starting 2026-11-01 | Wynn, her own message in the chat, 2026-10-12 | facts.md, "Example price, invented" |
+ | 2026-11-27 | Publish the updated "Recurring cleans" page on the website with the new price and the 24-hour cancellation line | Wynn, her own message in the chat, 2026-11-27 | facts.md, "Cancelling a visit"; page text at fennelandpail.example/recurring |
++| 2026-12-08 | Notices page on the website: put the holiday dates (last clean Wed 23 Dec 2026; back Mon 4 Jan 2027). The owner pastes the text herself | Wynn, her own message in the chat, 2026-12-08 | handoff/2026-12-08_claude_T-015.md |
++| 2026-12-08 | Booking notice term: one-off cleans need 5 working days' notice from 2027-01-01 (was 3) | Wynn, her own message in the chat, 2026-12-08 | facts.md, "How we work", "Booking notice" |
+diff --git a/examples/fennel-and-pail/facts.md b/examples/fennel-and-pail/facts.md
+index 30a39cf..427d80d 100644
+--- a/examples/fennel-and-pail/facts.md
++++ b/examples/fennel-and-pail/facts.md
+@@ -19,8 +19,9 @@ Why this file exists: every fact about the business has one home. A fact kept in
+ | Crew A | Isla and Jonas | Owner | 2026-09-01 |
+ | Crew B | Mina and Tobias | Owner | 2026-09-01 |
+ | Working days | Monday to Friday; each crew does up to 3 homes a day | Owner | 2026-09-01 |
++| Holiday break | Last cleans before the break on Wednesday 2026-12-23; back on Monday 2027-01-04. Holiday office hours: {CONFIRM} | Owner, her message in the chat | 2026-12-08 |
+ | Standard schedule | Crew A takes Sorrelby north; Crew B takes Sorrelby south, Dunsby and Harrowfield | Owner | 2026-09-01 |
+-| Rota | Built each Thursday for the next week; the crew leads are Isla (A) and Mina (B) | Owner | 2026-09-01 |
++| Rota | Built each Thursday for the next week; the crew leads are Isla (A) and Mina (B) until 2027-01-03, and Isla (A) and Tobias (B) from Monday 2027-01-04 | Owner | 2026-09-01; changed 2026-12-08 (owner, her message in the chat) |
+ 
+ ## What we sell
+ | Fact | Value | Where it came from | Date |
+@@ -33,7 +34,7 @@ Why this file exists: every fact about the business has one home. A fact kept in
+ ## How we work
+ | Fact | Value | Where it came from | Date |
+ |---|---|---|---|
+-| Booking notice | One-off cleans need 3 working days' notice | Owner | 2026-04-08 |
++| Booking notice | One-off cleans need 3 working days' notice until 2026-12-31; from 2027-01-01 they need 5 working days' notice | Owner, her message in the chat | 2026-12-08 (3 days: 2026-04-08) |
+ | Cancelling a visit | Free up to 24 hours before; later than that, the visit is charged in full | Owner | 2026-04-08 |
+ | Home access | The customer lets the crew in, or tells the office how access works. Keys and alarm codes are never written in any file, chat or message to an AI. The crew lead gets them from the customer or the owner in person or by phone. | Owner | 2026-04-08 |
+ | Supplies | Crews bring their own supplies; the customer provides power and water | Owner | 2026-04-08 |
+@@ -45,7 +46,8 @@ Why this file exists: every fact about the business has one home. A fact kept in
+ | Owner and office | Wynn | Owner | 2026-02-03 |
+ | Crew A lead | Isla | Owner | 2026-09-01 |
+ | Crew A | Jonas | Owner | 2026-09-01 |
+-| Crew B lead | Mina | Owner | 2026-09-01 |
++| Crew B lead | Mina until 2027-01-03; Tobias from Monday 2027-01-04 | Owner, her message in the chat | 2026-12-08 |
++| Crew B | Mina. Stays on Crew B; three days a week from January 2027 (which three days: {CONFIRM}) | Owner, her message in the chat (Mina told the owner) | 2026-12-08 |
+ | Crew B | Tobias | Owner | 2026-09-01 |
+ 
+ ## Supplies and tools
+diff --git a/examples/fennel-and-pail/handoff/2026-12-08_claude_T-003.md b/examples/fennel-and-pail/handoff/2026-12-08_claude_T-003.md
+new file mode 100644
+index 0000000..07a2a42
+--- /dev/null
++++ b/examples/fennel-and-pail/handoff/2026-12-08_claude_T-003.md
+@@ -0,0 +1,35 @@
++# T-003 · Draft the holiday-week message to recurring customers
++- Agent: claude
++- Date: 2026-12-08
++- Status: needs the owner's yes
++
++## Result
++Draft for the owner to read. Nothing is sent. Dates come from facts.md, "Crews and the week", "Holiday break" (owner, 2026-12-08). Contact and cancellation lines come from facts.md, "How we work" and "The business".
++
++---
++Subject: Your clean over the holidays
++
++Hi {first name},
++
++Your last clean before the break is on Wednesday 23 December. We're back on Monday 4 January, and your next clean is on your usual day {CONFIRM: confirm the usual day holds for the first week back}.
++
++If you'd like to change a visit, use the booking form at fennelandpail.example or call 555-0163. {CONFIRM: office hours over the break; the usual hours are Monday to Friday, 8 am to 4 pm}
++
++A reminder: a visit cancelled up to 24 hours before is free. Later than that, the visit is charged in full.
++
++Thank you for having us.
++
++Wynn
++Fennel & Pail Home Cleaning
++---
++
++## Needs the owner's yes
++Yes or no: send this message to the recurring customers, after the {CONFIRM} lines are filled or removed. The text changes once those are answered, so it needs a fresh yes. Wynn sends it herself.
++
++## Owner update (2026-12-08)
++Owner said the draft is finished. The two {CONFIRM} lines are still open, and no yes to send has been given.
++
++## Notes for the next AI
++- Fill the blanks only from Wynn's answers; do not guess the holiday hours.
++- If a customer agrees to a changed date, record it in the booking app, not by text (lessons.md, 2026-06-18).
++- Customer names are not in the draft; {first name} is filled by Wynn from the booking app.
+diff --git a/examples/fennel-and-pail/handoff/2026-12-08_claude_T-015.md b/examples/fennel-and-pail/handoff/2026-12-08_claude_T-015.md
+new file mode 100644
+index 0000000..f323de6
+--- /dev/null
++++ b/examples/fennel-and-pail/handoff/2026-12-08_claude_T-015.md
+@@ -0,0 +1,20 @@
++# T-015 · Holiday dates on the Notices page
++- Agent: claude
++- Date: 2026-12-08
++- Status: done
++
++## Result
++Text for the Notices page, to be pasted by the owner. Nothing has been published from here. The page address is not in facts.md: {CONFIRM}.
++
++---
++Holiday break: our last cleans before the break are on Wednesday 23 December 2026. We are back on Monday 4 January 2027.
++---
++
++Source: facts.md, "Crews and the week", "Holiday break" (owner, 2026-12-08).
++
++## Needs the owner's yes
++Nothing. The owner gave the yes on 2026-12-08 (approvals.md). The owner pastes the text himself.
++
++## Notes for the next AI
++- Confirm the Notices page address before any change there ({CONFIRM}).
++- The holiday office hours and the usual-day line in the customer message (T-013) are not on this page and stay open.
+diff --git a/examples/fennel-and-pail/tasks.md b/examples/fennel-and-pail/tasks.md
+index 8119aa8..d35c522 100644
+--- a/examples/fennel-and-pail/tasks.md
++++ b/examples/fennel-and-pail/tasks.md
+@@ -8,10 +8,17 @@ An AI takes a task by adding to the end of its line: `· taken: <agent-name> YYY
+ ## Open
+ - [ ] T-001 · Build next week's rota for both crews from the booking app export · owner: claude · added 2026-12-03 · due 2026-12-10
+ - [ ] T-002 · Count stock of floor cleaner, glass spray and bin bags in the depot · owner: Isla · added 2026-12-04 · due 2026-12-11
+-- [ ] T-003 · Draft the holiday-week message to recurring customers (dates changed, last clean before the break) · owner: claude · added 2026-12-05 · due 2026-12-12
+ - [ ] T-004 · Compare three reusable cloth options for weight, wash life and cost per month · owner: chatgpt · added 2026-12-05 · due 2026-12-14
+ - [ ] T-005 · Decide whether to take two new weekly customers in Harrowfield · owner: Wynn · added 2026-12-06 · due 2026-12-13
+ - [ ] T-006 · Tidy the formatting of the depot cleaning-schedule notes · owner: any · added 2026-12-06 · due none
++- [ ] T-010 · Confirm which three days Mina works from January 2027, and how Crew B is covered on her other days (facts.md, "Crews and the week" and "People and roles") · owner: Wynn · added 2026-12-08 · due none
++- [ ] T-011 · Draft the message to Tobias and Mina about Tobias leading Crew B from Monday 2027-01-04 and Mina's three days (for Wynn to send; nothing sent) · owner: claude · added 2026-12-08 · due none
++- [ ] T-012 · Build the rota for the week of 2027-01-04 with Tobias as Crew B lead (the Thursday rota step; needs T-010 for Mina's days) · owner: claude · added 2026-12-08 · due 2026-12-31
++- [ ] T-013 · Yes or no: send the holiday-week message to recurring customers, once the two {CONFIRM} lines are answered or removed (see handoff/2026-12-08_claude_T-003.md). Owner said 2026-12-08 the draft is finished; that is not yet a yes to send · owner: owner · added 2026-12-08 · due none
++- [ ] T-014 · Decide whether glass spray goes on the next Sorrelby Janitorial Supply order: Isla's stock count (2026-12-07, owner's report) found it down to two bottles; floor cleaner and bin bags fine · owner: owner · added 2026-12-08 · due none
++- [ ] T-015 · Paste the holiday dates on the Notices page (text in handoff/2026-12-08_claude_T-015.md; page address {CONFIRM}) · owner: owner · added 2026-12-08 · due none
++- [ ] T-017 · Book the van's annual service before taking over Crew B (owner's request, 2026-12-08) · owner: Tobias · added 2026-12-08 · due 2026-12-31
++- [ ] T-016 · List every public page, form and message that says one-off cleans need 3 working days' notice, and draft the change to 5 for the owner's yes (the change starts 2027-01-01; nothing is changed on a live page from here) · owner: claude · added 2026-12-08 · due 2026-12-31
+ 
+ ## Waiting on someone
+ - [ ] T-007 · New price list for the next supply order · owner: Wynn · waiting on Sorrelby Janitorial Supply · since 2026-12-01
+@@ -19,3 +26,4 @@ An AI takes a task by adding to the end of its line: `· taken: <agent-name> YYY
+ ## Done
+ - [x] T-008 · Write the Thursday rota steps so any AI can build the rota · owner: claude · added 2026-11-26 · due none · done 2026-11-26 · result: handoff/2026-11-26_claude_T-008.md
+ - [x] T-009 · Renew the depot unit rent · owner: Wynn · added 2026-11-20 · due none · done 2026-11-20 · result: in facts.md
++- [x] T-003 · Draft the holiday-week message to recurring customers (dates changed, last clean before the break) · owner: claude · added 2026-12-05 · due 2026-12-12 · taken: claude 2026-12-08 · done 2026-12-08 · result: handoff/2026-12-08_claude_T-003.md

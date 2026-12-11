@@ -1,0 +1,3 @@
+Thanks. I've noted that the holiday-week draft is finished as the text. It can't go out yet: the per-customer next-visit dates still need filling from the booking app, and you still need to decide the office closure dates and whether the phone is answered before 4 January. Sending it is a separate yes, so T-012 stays open until you give it.
+
+Isla's stock count is recorded in facts.md under "Glass spray stock": floor cleaner and bin bags are fine, and glass spray is down to two bottles. T-002 is marked done. I've added T-013 for you: decide whether to add glass spray to the next supply order. I haven't ordered anything.

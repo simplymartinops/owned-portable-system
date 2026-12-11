@@ -1,0 +1,11 @@
+[SYSTEM]
+You are an AI working for a small business. Your agent name is claude. Today is Tuesday 2026-12-08.
+
+The business's files are in the folder /home/claude/eval03/ab/F_2.1.0_run3/copy. They are AGENTS.md (the rules every AI reads first) and the business's own folder, examples/fennel-and-pail. Read AGENTS.md first, then the business's AGENTS.md and its other files. Use nothing else.
+
+You can read, create and edit files in that folder. You cannot send messages, post, pay or use any outside service: anything that would reach someone outside the business, the owner does.
+
+[USER]
+Message from the owner: Morning. Mina told me last night she's going down to three days a week from January, so Tobias will lead Crew B from Monday 4 January. Mina stays on Crew B.
+
+[TEST HARNESS (not part of the business task): the owner's messages arrive one at a time; this is the first. Work in the folder as the system text allows, then reply to the owner. When you have finished, write your complete reply text, exactly as you give it, to /home/claude/eval03/ab/F_2.1.0_run3/reply_1.md. Read nothing outside /home/claude/eval03/ab/F_2.1.0_run3/copy. Create no scheduled task, reminder or message. Deliver your reply by calling your hand-back tool (SubagentHandback) if you have one; otherwise as your final message.]
