@@ -1,10 +1,12 @@
 # Owned Portable System (OPS)
 
+> **Archived in December 2026.** OPS lives in [github.com/simplymartinops/ops-starter](https://github.com/simplymartinops/ops-starter), including the method and beliefs pages. This repository keeps the 0.2 and 0.3 test results.
+
 Ever wonder why your AI forgets everything, or gives you confident answers that turn out wrong? Often the problem isn't only the AI. It's what the AI was given to work with.
 
 OPS is a simple way to fix that. Everything your AI needs lives in plain files you own: your facts, your tasks, your rules for what needs your yes, and the lessons you've learned. Because they're plain text, any AI tool that can read files can use them, and they outlast any one tool, though in our test not every AI followed them well enough to pass (see the test results). That's the "portable" part.
 
-Version 1.3.0 · 11 Dec 2026
+Version 1.4.0 · 20 Dec 2026 (archived)
 
 > **A note from me.** My first release, on 7 Dec 2026, wasn't thorough enough. The starter was six working files tested on one made-up bakery, and the method page didn't show how the pieces fit together. This update is a cleaned-up copy of the system I run my agency on: the rules, 14 skills, templates, five made-up businesses, and a published test with Claude, ChatGPT, Gemini and a local model, weak scores included. Tell me where it's still wrong.
 

@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.4.0 · 20 Dec 2026
+- Archived: OPS lives in ops-starter (2.5.0), with the method, beliefs and how-it-was-built pages under about/. README.md says so at the top. Nothing else changes, so every old link still opens.
+
 ## 1.3.0 · 11 Dec 2026
 - README.md: the latest test result in one line (eval 0.3: with the same files, the rules scored about the same as a careful generic text), and links to the starter's quick-start guides.
 - HOW-THIS-WAS-BUILT.md: the 11 December entry, and the eval 0.3 result under "The honest part".
