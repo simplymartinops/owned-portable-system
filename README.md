@@ -1,6 +1,6 @@
 # Owned Portable System (OPS)
 
-> **Archived in December 2026.** OPS lives in [github.com/simplymartinops/ops-starter](https://github.com/simplymartinops/ops-starter), including the method and beliefs pages. This repository keeps the 0.2 and 0.3 test results.
+> **Archived in December 2026.** OPS lives in [github.com/simplymartinops/ops-starter](https://github.com/simplymartinops/ops-starter), including the method, beliefs and how-this-was-built pages (this repository keeps its earlier copies). This repository keeps the 0.2 and 0.3 test results.
 
 Ever wonder why your AI forgets everything, or gives you confident answers that turn out wrong? Often the problem isn't only the AI. It's what the AI was given to work with.
 
